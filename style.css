@@ -1,0 +1,40 @@
+/* Custom CSS for finer control and overrides */
+
+/* A simple, clean font for the entire body */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Ensure container centers on the page */
+.container {
+    max-width: 800px;
+}
+
+/* Form styling based on provided images' clean aesthetic */
+.form-input, .form-select {
+    transition: all 0.2s ease-in-out;
+}
+
+.form-input:focus, .form-select:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+    border-color: #3b82f6;
+}
+
+/* Button styling to match the "APPLY NOW" button in the provided image */
+button[type="submit"] {
+    background-color: #1e40af; /* A deep blue matching the theme */
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 0.5rem;
+    padding: 0.75rem 2rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
